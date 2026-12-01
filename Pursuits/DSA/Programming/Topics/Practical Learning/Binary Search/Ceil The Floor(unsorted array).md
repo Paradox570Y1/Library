@@ -69,3 +69,52 @@ class Solution {
     }
 }
 ```
+
+
+
+# Using Binary Search (for practice)
+
+```java
+class Solution {
+    public int[] getFloorAndCeil(int x, int[] arr) {
+        // code here
+        Arrays.sort(arr);
+        int floor = findFloor(x, arr);
+        int ceil = findCeil(x, arr);
+        return new int[]{floor, ceil};
+    }
+    
+    private int findFloor(int x, int[] arr) {
+        int low = 0, high = arr.length - 1;
+        while (low <= high) {
+            int mid = low + (high - low)/2;
+            if (arr[mid] <= x) {
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+            }
+        }
+        
+        if (validIdx(low - 1, arr.length)) return arr[low-1];
+        return -1;
+    }
+    
+    private int findCeil(int x, int[] arr) {
+        int low = 0, high = arr.length - 1;
+        while (low <= high) {
+            int mid = low + (high - low)/2;
+            if (arr[mid] >= x) {
+                high = mid - 1;
+            } else {
+                low = mid + 1;
+            }
+        }
+        if (validIdx(high + 1, arr.length))return arr[high+1];
+        return -1;
+    }
+    
+    private boolean validIdx(int idx, int len) {
+        return idx >= 0 && idx < len;
+    }
+}
+```

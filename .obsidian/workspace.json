@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "ea9ac3c433b184ec",
+        "id": "b55e9bd95fedf8d5",
         "type": "tabs",
         "children": [
           {
-            "id": "eae377c621929f08",
+            "id": "bd66694c901b3879",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor in a Sorted Array.md",
-                "mode": "source",
-                "source": false
+                "file": "Assets/Blueprints/AI Engineering.excalidraw"
               },
-              "icon": "lucide-file",
-              "title": "Floor in a Sorted Array"
+              "icon": "excalidraw-icon",
+              "title": "AI Engineering"
             }
           }
         ]
@@ -215,7 +213,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor in a Sorted Array.md",
+                "file": "Assets/Blueprints/AI Engineering.excalidraw",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -299,38 +297,40 @@
       "media-extended:Open media": false,
       "obsidian-shellcommands:Shell commands: Custom variables": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-extract-pdf-highlights:PDF Highlights": false,
-      "periodic-notes:Open today": false
+      "periodic-notes:Open today": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "eae377c621929f08",
+  "active": "bd66694c901b3879",
   "lastOpenFiles": [
+    "Assets/Blueprints/AI Engineering.excalidraw",
+    "Assets/Blueprints/Untitled.md",
+    "Assets/Blueprints",
+    "Pursuits/Automation Engine/About AI/Working of AI.md",
+    "Pursuits/Automation Engine/Pre Discovery/Raw data.md",
+    "Pursuits/Automation Engine/About AI",
+    "Pursuits/Automation Engine/Pre Discovery/Diagrams/AE-1.md",
+    "Pursuits/Automation Engine/Pre Discovery/Candidate Requirements.md",
+    "Pursuits/Untitled.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find minimum in Rotated Sorted Array.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Binary Search.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning.md",
+    "Pursuits/DSA/Programming/Topics/Array Questions.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium.md",
+    "Pursuits/DSA/Programming.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search in Rotated Sorted Array II.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search in Rotated Sorted Array I.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor and Ceil(sorted array).md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find no of occurrence in sorted array.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find the first or last occurrence of a given number in a sorted array.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search Insert Position.md",
+    "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Ceil The Floor(unsorted array).md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor in a Sorted Array.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Upper bound.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Lower Bound.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/BS Theory.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning.md",
-    "Pursuits/DSA/Programming.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Subarray sum equals K.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Rotate Matrix by 90 degrees.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Set Matrix Zeroes.md",
-    "Assets/Images/121. Best Time to Buy and Sell Stock.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Maximum subarray sum.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Majority Element greater than n by 2 times.md",
-    "Pursuits/DSA/Programming/Topics/Array Questions.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Spiral Matrix.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Graphs/Graphs.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Longest Consecutive Sequence.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Leaders in an Array problem.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Next Permutation.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Rearrange the array in alternating positive and negative items.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Max sum in sub-arrays with min values.md",
-    "Pursuits/DSA/Programming/Topics/Recursion/Recursion(Pattern Wise).md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/Longest Subarray with given Sum K(Positives).md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Sort an array of 0's 1's and 2's.md",
     "Pursuits/Automation Engine/Pre Discovery/Diagrams",
     "Assets/Prompts",
     "Pursuits/GoLang/Programming",
@@ -339,8 +339,6 @@
     "Pursuits/Automation Engine/Pre Discovery",
     "Pursuits/Automation Engine",
     "Pursuits/Trading/Basics",
-    "Pursuits/Trading",
-    "Assets/Books/computer-networking-a-top-down-approach-9.pdf",
     "Assets/Images/Pasted image 20260706234335.png",
     "Assets/Images/Pasted image 20260706234328.png",
     "Assets/Images/Pasted image 20260705123831.png",
