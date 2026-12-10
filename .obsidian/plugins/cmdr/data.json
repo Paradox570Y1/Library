@@ -11,9 +11,13 @@
   "pageHeader": [],
   "macros": [],
   "explorer": [],
+  "emptyState": [],
+  "textToolbarCommands": [],
   "hide": {
     "statusbar": [],
-    "leftRibbon": []
+    "leftRibbon": [],
+    "editorMenuItems": [],
+    "fileMenuItems": []
   },
   "spacing": "18",
   "advancedToolbar": {
@@ -25,5 +29,6 @@
     "mappedIcons": [],
     "tooltips": false,
     "heightOffset": 0
-  }
+  },
+  "spacingReset": true
 }

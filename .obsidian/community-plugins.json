@@ -2,9 +2,7 @@
   "calendar",
   "obsidian-icon-folder",
   "obsidian-timestamp-notes",
-  "settings-search",
   "recent-files-obsidian",
-  "url-into-selection",
   "periodic-notes",
   "templater-obsidian",
   "obsidian-tracker",
@@ -18,9 +16,12 @@
   "highlightr-plugin",
   "beautitab",
   "execute-code",
-  "obsidian-vault-statistics-plugin",
   "obsidian-git",
-  "obsidian-extract-pdf-highlights",
   "pdf-plus",
-  "obsidian-excalidraw-plugin"
+  "obsidian-excalidraw-plugin",
+  "url-into-selection",
+  "obsidian-vault-statistics-plugin",
+  "obsidian-projects",
+  "cmdr",
+  "janitor"
 ]
