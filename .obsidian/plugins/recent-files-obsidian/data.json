@@ -5,6 +5,10 @@
       "path": "Assets/Blueprints/AI Engineering.excalidraw"
     },
     {
+      "basename": "AI Engineering",
+      "path": "Pursuits/AI/AI Engineering.md"
+    },
+    {
       "basename": "Working of AI",
       "path": "Pursuits/Automation Engine/About AI/Working of AI.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Factors affecting trade",
       "path": "Pursuits/Trading/Basics/Factors affecting trade.md"
-    },
-    {
-      "basename": "Union of Two Sorted Arrays",
-      "path": "Assets/Images/Union of Two Sorted Arrays.md"
     }
   ],
   "omittedPaths": []

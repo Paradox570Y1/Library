@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "b55e9bd95fedf8d5",
+        "id": "9e936dc8b2841464",
         "type": "tabs",
         "children": [
           {
-            "id": "bd66694c901b3879",
+            "id": "4a5aa486341ae58b",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
@@ -96,8 +96,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 271.5,
-    "collapsed": true
+    "width": 271.5
   },
   "right": {
     "id": "76b97e6610280919",
@@ -305,9 +304,11 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "bd66694c901b3879",
+  "active": "4a5aa486341ae58b",
   "lastOpenFiles": [
     "Assets/Blueprints/AI Engineering.excalidraw",
+    "Pursuits/AI/AI Engineering.md",
+    "Pursuits/AI",
     "Assets/Blueprints/Untitled.md",
     "Assets/Blueprints",
     "Pursuits/Automation Engine/About AI/Working of AI.md",
@@ -334,15 +335,12 @@
     "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Lower Bound.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/BS Theory.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Subarray sum equals K.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Rotate Matrix by 90 degrees.md",
     "Pursuits/Automation Engine/Pre Discovery/Diagrams",
     "Assets/Prompts",
     "Pursuits/GoLang/Programming",
     "Pursuits/GoLang",
     "Pursuits/Trading/Basics/Broker",
     "Pursuits/Automation Engine/Pre Discovery",
-    "Pursuits/Automation Engine",
-    "Pursuits/Trading/Basics",
     "Assets/Images/Pasted image 20260706234335.png",
     "Assets/Images/Pasted image 20260706234328.png",
     "Assets/Images/Pasted image 20260705123831.png",
