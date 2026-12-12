@@ -1,144 +1,40 @@
 {
   "recentFiles": [
     {
-      "basename": "AI Engineering",
-      "path": "Assets/Blueprints/AI Engineering.excalidraw"
+      "basename": "PLAN",
+      "path": "Pursuits/AI/Assets/PLAN.md"
     },
     {
       "basename": "AI Engineering",
       "path": "Pursuits/AI/AI Engineering.md"
     },
     {
-      "basename": "Working of AI",
-      "path": "Pursuits/Automation Engine/About AI/Working of AI.md"
-    },
-    {
-      "basename": "Raw data",
-      "path": "Pursuits/Automation Engine/Pre Discovery/Raw data.md"
-    },
-    {
-      "basename": "AE-1",
-      "path": "Pursuits/Automation Engine/Pre Discovery/Diagrams/AE-1.md"
-    },
-    {
-      "basename": "Candidate Requirements",
-      "path": "Pursuits/Automation Engine/Pre Discovery/Candidate Requirements.md"
-    },
-    {
-      "basename": "Find minimum in Rotated Sorted Array",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find minimum in Rotated Sorted Array.md"
-    },
-    {
-      "basename": "Binary Search",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Binary Search.md"
-    },
-    {
-      "basename": "Practical Learning",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning.md"
-    },
-    {
-      "basename": "Array Questions",
-      "path": "Pursuits/DSA/Programming/Topics/Array Questions.md"
+      "basename": "Rearrange the array in alternating positive and negative items",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Rearrange the array in alternating positive and negative items.md"
     },
     {
       "basename": "Medium",
       "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium.md"
     },
     {
+      "basename": "Array Questions",
+      "path": "Pursuits/DSA/Programming/Topics/Array Questions.md"
+    },
+    {
+      "basename": "Hard",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Hard.md"
+    },
+    {
+      "basename": "Practical Learning",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning.md"
+    },
+    {
       "basename": "Programming",
       "path": "Pursuits/DSA/Programming.md"
     },
     {
-      "basename": "Search in Rotated Sorted Array II",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search in Rotated Sorted Array II.md"
-    },
-    {
-      "basename": "Search in Rotated Sorted Array I",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search in Rotated Sorted Array I.md"
-    },
-    {
-      "basename": "Floor and Ceil(sorted array)",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor and Ceil(sorted array).md"
-    },
-    {
-      "basename": "Find no of occurrence in sorted array",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find no of occurrence in sorted array.md"
-    },
-    {
-      "basename": "Find the first or last occurrence of a given number in a sorted array",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find the first or last occurrence of a given number in a sorted array.md"
-    },
-    {
-      "basename": "Search Insert Position",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search Insert Position.md"
-    },
-    {
-      "basename": "Ceil The Floor(unsorted array)",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Ceil The Floor(unsorted array).md"
-    },
-    {
-      "basename": "Floor in a Sorted Array",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor in a Sorted Array.md"
-    },
-    {
-      "basename": "Upper bound",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Upper bound.md"
-    },
-    {
-      "basename": "Lower Bound",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Lower Bound.md"
-    },
-    {
-      "basename": "BS Theory",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/BS Theory.md"
-    },
-    {
-      "basename": "Subarray sum equals K",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Subarray sum equals K.md"
-    },
-    {
-      "basename": "Rotate Matrix by 90 degrees",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Rotate Matrix by 90 degrees.md"
-    },
-    {
-      "basename": "Set Matrix Zeroes",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Set Matrix Zeroes.md"
-    },
-    {
       "basename": "121. Best Time to Buy and Sell Stock",
       "path": "Assets/Images/121. Best Time to Buy and Sell Stock.md"
-    },
-    {
-      "basename": "Maximum subarray sum",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Maximum subarray sum.md"
-    },
-    {
-      "basename": "Majority Element greater than n by 2 times",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Majority Element greater than n by 2 times.md"
-    },
-    {
-      "basename": "Spiral Matrix",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Spiral Matrix.md"
-    },
-    {
-      "basename": "Graphs",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Graphs/Graphs.md"
-    },
-    {
-      "basename": "Longest Consecutive Sequence",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Longest Consecutive Sequence.md"
-    },
-    {
-      "basename": "Leaders in an Array problem",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Leaders in an Array problem.md"
-    },
-    {
-      "basename": "Next Permutation",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Next Permutation.md"
-    },
-    {
-      "basename": "Rearrange the array in alternating positive and negative items",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Rearrange the array in alternating positive and negative items.md"
     },
     {
       "basename": "Max sum in sub-arrays with min values",
@@ -149,12 +45,20 @@
       "path": "Pursuits/DSA/Programming/Topics/Recursion/Recursion(Pattern Wise).md"
     },
     {
+      "basename": "Maximum subarray sum",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Maximum subarray sum.md"
+    },
+    {
       "basename": "Easy",
       "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy.md"
     },
     {
       "basename": "Longest Subarray with given Sum K(Positives)",
       "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/Longest Subarray with given Sum K(Positives).md"
+    },
+    {
+      "basename": "Majority Element greater than n by 2 times",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Majority Element greater than n by 2 times.md"
     },
     {
       "basename": "Sort an array of 0's 1's and 2's",
@@ -165,12 +69,28 @@
       "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/2SumProblem.md"
     },
     {
+      "basename": "AE-1",
+      "path": "Pursuits/Automation Engine/Pre Discovery/Diagrams/AE-1.md"
+    },
+    {
       "basename": "Effective Instruction",
       "path": "Assets/Prompts/Effective Instruction.md"
     },
     {
       "basename": "Code correctness",
       "path": "Assets/Prompts/Code correctness.md"
+    },
+    {
+      "basename": "Candidate Requirements",
+      "path": "Pursuits/Automation Engine/Pre Discovery/Candidate Requirements.md"
+    },
+    {
+      "basename": "Raw data",
+      "path": "Pursuits/Automation Engine/Pre Discovery/Raw data.md"
+    },
+    {
+      "basename": "Subarray sum equals K",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Subarray sum equals K.md"
     },
     {
       "basename": "Find the number that appears once, and the other numbers twice",
@@ -199,6 +119,82 @@
     {
       "basename": "Factors affecting trade",
       "path": "Pursuits/Trading/Basics/Factors affecting trade.md"
+    },
+    {
+      "basename": "Union of Two Sorted Arrays",
+      "path": "Assets/Images/Union of Two Sorted Arrays.md"
+    },
+    {
+      "basename": "Basics",
+      "path": "Pursuits/Trading/Basics.md"
+    },
+    {
+      "basename": "Trading styles",
+      "path": "Pursuits/Trading/Basics/Trading styles.md"
+    },
+    {
+      "basename": "Intraday vs Delivery Equity",
+      "path": "Pursuits/Trading/Basics/Intraday vs Delivery Equity.md"
+    },
+    {
+      "basename": "Stock Trade Cost Breakdown",
+      "path": "Pursuits/Trading/Basics/Stock Trade Cost Breakdown.md"
+    },
+    {
+      "basename": "Security",
+      "path": "Pursuits/Trading/Basics/Security.md"
+    },
+    {
+      "basename": "283. Move Zeroes",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/283. Move Zeroes.md"
+    },
+    {
+      "basename": "189. Rotate Array",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/189. Rotate Array.md"
+    },
+    {
+      "basename": "Broker",
+      "path": "Pursuits/Trading/Basics/Broker.md"
+    },
+    {
+      "basename": "26. Remove Duplicates from Sorted Array",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/26. Remove Duplicates from Sorted Array.md"
+    },
+    {
+      "basename": "Approx Trade charges",
+      "path": "Pursuits/Trading/Basics/Broker/Approx Trade charges.md"
+    },
+    {
+      "basename": "1752. Check if Array Is Sorted and Rotated",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/1752. Check if Array Is Sorted and Rotated.md"
+    },
+    {
+      "basename": "Auto Square Off charges",
+      "path": "Pursuits/Trading/Basics/Broker/Auto Square Off charges.md"
+    },
+    {
+      "basename": "DP Charges",
+      "path": "Pursuits/Trading/Basics/Broker/DP Charges.md"
+    },
+    {
+      "basename": "AMC Charges",
+      "path": "Pursuits/Trading/Basics/Broker/AMC Charges.md"
+    },
+    {
+      "basename": "Central Securities Depositories",
+      "path": "Pursuits/Trading/Basics/Central Securities Depositories.md"
+    },
+    {
+      "basename": "Target",
+      "path": "Archive/UCA/CC/Components/Target.md"
+    },
+    {
+      "basename": "computer-networking-a-top-down-approach-9",
+      "path": "Assets/Books/computer-networking-a-top-down-approach-9.pdf"
+    },
+    {
+      "basename": "Computer Networks",
+      "path": "Pursuits/System Design/Phases/Phase 1/Computer Networks.md"
     }
   ],
   "omittedPaths": []
