@@ -1,28 +1,108 @@
 {
   "recentFiles": [
     {
-      "basename": "PLAN",
-      "path": "Pursuits/AI/Assets/PLAN.md"
+      "basename": "absolute",
+      "path": "Pursuits/WebD/HTML/absolute.md"
     },
     {
-      "basename": "AI Engineering",
-      "path": "Pursuits/AI/AI Engineering.md"
+      "basename": "Add Numbers",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/LinkedList/Add Numbers.md"
     },
     {
-      "basename": "Rearrange the array in alternating positive and negative items",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Rearrange the array in alternating positive and negative items.md"
+      "basename": "All divisors of number",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/All divisors of number.md"
     },
     {
-      "basename": "Medium",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium.md"
+      "basename": "AOC 1",
+      "path": "Archive/UCA/AOC/AOC 1.md"
     },
     {
-      "basename": "Array Questions",
-      "path": "Pursuits/DSA/Programming/Topics/Array Questions.md"
+      "basename": "Bit Manipulation 1",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Bit Manipulation/Bit Manipulation 1.md"
     },
     {
-      "basename": "Hard",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Hard.md"
+      "basename": "Combination Sum 3",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/DP/Combination Sum 3.md"
+    },
+    {
+      "basename": "Combinations sum 2",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/DP/Combinations sum 2.md"
+    },
+    {
+      "basename": "Content",
+      "path": "Archive/UCA/Evening Session/CN_OS/Content.md"
+    },
+    {
+      "basename": "Count no. of Set Bits",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Bit Manipulation/Count no. of Set Bits.md"
+    },
+    {
+      "basename": "DP",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/DP/DP.md"
+    },
+    {
+      "basename": "Eslint",
+      "path": "Pursuits/WebD/JavaScript files/Backend/Eslint.md"
+    },
+    {
+      "basename": "Find the starting point",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/LinkedList/Find the starting point.md"
+    },
+    {
+      "basename": "Find XOR in range",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Bit Manipulation/Find XOR in range.md"
+    },
+    {
+      "basename": "Implement Atoi",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Strings/Implement Atoi.md"
+    },
+    {
+      "basename": "Largest Odd Number in a String",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Strings/Largest Odd Number in a String.md"
+    },
+    {
+      "basename": "JPMorgan",
+      "path": "Archive/Interns/JPMorgan.md"
+    },
+    {
+      "basename": "Learnings",
+      "path": "Pursuits/DSA/Programming/Topics/Java Fundamentals/Learnings.md"
+    },
+    {
+      "basename": "Merge two sorted arrays",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Merge two sorted arrays.md"
+    },
+    {
+      "basename": "Middle of LL",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/LinkedList/Middle of LL.md"
+    },
+    {
+      "basename": "N-Queens",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/DP/N-Queens.md"
+    },
+    {
+      "basename": "oblivion",
+      "path": "Archive/UCA/NALR/VA/oblivion.md"
+    },
+    {
+      "basename": "offer() vs add() in queue",
+      "path": "Pursuits/DSA/Programming/Topics/Java Fundamentals/offer() vs add() in queue.md"
+    },
+    {
+      "basename": "Palindrome check with Recursion",
+      "path": "Pursuits/DSA/Programming/Topics/Recursion/Palindrome check with Recursion.md"
+    },
+    {
+      "basename": "3318. Find X-Sum of All K-Long Subarrays I",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Sliding Window/3318. Find X-Sum of All K-Long Subarrays I.md"
+    },
+    {
+      "basename": "1461. Check If a String Contains All Binary Codes of Size K",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Bit Manipulation/1461. Check If a String Contains All Binary Codes of Size K.md"
+    },
+    {
+      "basename": "121. Best Time to Buy and Sell Stock",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/DP/121. Best Time to Buy and Sell Stock.md"
     },
     {
       "basename": "Practical Learning",
@@ -33,168 +113,92 @@
       "path": "Pursuits/DSA/Programming.md"
     },
     {
-      "basename": "121. Best Time to Buy and Sell Stock",
-      "path": "Assets/Images/121. Best Time to Buy and Sell Stock.md"
+      "basename": "Pasted image 20261213092428",
+      "path": "Assets/Images/Pasted image 20261213092428.png"
     },
     {
-      "basename": "Max sum in sub-arrays with min values",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Max sum in sub-arrays with min values.md"
+      "basename": "Large Language Models(A)",
+      "path": "Pursuits/AI/Assets/Large Language Models(A).md"
     },
     {
-      "basename": "Recursion(Pattern Wise)",
-      "path": "Pursuits/DSA/Programming/Topics/Recursion/Recursion(Pattern Wise).md"
+      "basename": "AI Engineering",
+      "path": "Pursuits/AI/AI Engineering.md"
     },
     {
-      "basename": "Maximum subarray sum",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Maximum subarray sum.md"
+      "basename": "Untitled 1",
+      "path": "Pursuits/AI/Assets/Untitled 1.md"
     },
     {
-      "basename": "Easy",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy.md"
+      "basename": "PLAN",
+      "path": "Pursuits/AI/Assets/PLAN.md"
     },
     {
-      "basename": "Longest Subarray with given Sum K(Positives)",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/Longest Subarray with given Sum K(Positives).md"
+      "basename": "AI Engineering",
+      "path": "Assets/Blueprints/AI Engineering.excalidraw"
     },
     {
-      "basename": "Majority Element greater than n by 2 times",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Majority Element greater than n by 2 times.md"
-    },
-    {
-      "basename": "Sort an array of 0's 1's and 2's",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Sort an array of 0's 1's and 2's.md"
-    },
-    {
-      "basename": "2SumProblem",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/2SumProblem.md"
-    },
-    {
-      "basename": "AE-1",
-      "path": "Pursuits/Automation Engine/Pre Discovery/Diagrams/AE-1.md"
-    },
-    {
-      "basename": "Effective Instruction",
-      "path": "Assets/Prompts/Effective Instruction.md"
-    },
-    {
-      "basename": "Code correctness",
-      "path": "Assets/Prompts/Code correctness.md"
-    },
-    {
-      "basename": "Candidate Requirements",
-      "path": "Pursuits/Automation Engine/Pre Discovery/Candidate Requirements.md"
+      "basename": "Working of AI",
+      "path": "Pursuits/Automation Engine/About AI/Working of AI.md"
     },
     {
       "basename": "Raw data",
       "path": "Pursuits/Automation Engine/Pre Discovery/Raw data.md"
     },
     {
-      "basename": "Subarray sum equals K",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium/Subarray sum equals K.md"
+      "basename": "AE-1",
+      "path": "Pursuits/Automation Engine/Pre Discovery/Diagrams/AE-1.md"
     },
     {
-      "basename": "Find the number that appears once, and the other numbers twice",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/Find the number that appears once, and the other numbers twice.md"
+      "basename": "Candidate Requirements",
+      "path": "Pursuits/Automation Engine/Pre Discovery/Candidate Requirements.md"
     },
     {
-      "basename": "Find the missing number in an array",
-      "path": "Pursuits/WebD/HTML/Attributes/Table Attributes/Find the missing number in an array.md"
+      "basename": "Find minimum in Rotated Sorted Array",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find minimum in Rotated Sorted Array.md"
     },
     {
-      "basename": "1991. Find the Middle Index in Array",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/1991. Find the Middle Index in Array.md"
+      "basename": "Binary Search",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Binary Search.md"
     },
     {
-      "basename": "Intersection of Sorted Arrays",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/Intersection of Sorted Arrays.md"
+      "basename": "Array Questions",
+      "path": "Pursuits/DSA/Programming/Topics/Array Questions.md"
     },
     {
-      "basename": "Programming",
-      "path": "Pursuits/GoLang/Programming.md"
+      "basename": "Medium",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Medium.md"
     },
     {
-      "basename": "Basics",
-      "path": "Pursuits/GoLang/Basics.md"
+      "basename": "Search in Rotated Sorted Array II",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search in Rotated Sorted Array II.md"
     },
     {
-      "basename": "Factors affecting trade",
-      "path": "Pursuits/Trading/Basics/Factors affecting trade.md"
+      "basename": "Search in Rotated Sorted Array I",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search in Rotated Sorted Array I.md"
     },
     {
-      "basename": "Union of Two Sorted Arrays",
-      "path": "Assets/Images/Union of Two Sorted Arrays.md"
+      "basename": "Floor and Ceil(sorted array)",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor and Ceil(sorted array).md"
     },
     {
-      "basename": "Basics",
-      "path": "Pursuits/Trading/Basics.md"
+      "basename": "Find no of occurrence in sorted array",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find no of occurrence in sorted array.md"
     },
     {
-      "basename": "Trading styles",
-      "path": "Pursuits/Trading/Basics/Trading styles.md"
+      "basename": "Find the first or last occurrence of a given number in a sorted array",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Find the first or last occurrence of a given number in a sorted array.md"
     },
     {
-      "basename": "Intraday vs Delivery Equity",
-      "path": "Pursuits/Trading/Basics/Intraday vs Delivery Equity.md"
+      "basename": "Search Insert Position",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search Insert Position.md"
     },
     {
-      "basename": "Stock Trade Cost Breakdown",
-      "path": "Pursuits/Trading/Basics/Stock Trade Cost Breakdown.md"
+      "basename": "Ceil The Floor(unsorted array)",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Ceil The Floor(unsorted array).md"
     },
     {
-      "basename": "Security",
-      "path": "Pursuits/Trading/Basics/Security.md"
-    },
-    {
-      "basename": "283. Move Zeroes",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/283. Move Zeroes.md"
-    },
-    {
-      "basename": "189. Rotate Array",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/189. Rotate Array.md"
-    },
-    {
-      "basename": "Broker",
-      "path": "Pursuits/Trading/Basics/Broker.md"
-    },
-    {
-      "basename": "26. Remove Duplicates from Sorted Array",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Easy/26. Remove Duplicates from Sorted Array.md"
-    },
-    {
-      "basename": "Approx Trade charges",
-      "path": "Pursuits/Trading/Basics/Broker/Approx Trade charges.md"
-    },
-    {
-      "basename": "1752. Check if Array Is Sorted and Rotated",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/1752. Check if Array Is Sorted and Rotated.md"
-    },
-    {
-      "basename": "Auto Square Off charges",
-      "path": "Pursuits/Trading/Basics/Broker/Auto Square Off charges.md"
-    },
-    {
-      "basename": "DP Charges",
-      "path": "Pursuits/Trading/Basics/Broker/DP Charges.md"
-    },
-    {
-      "basename": "AMC Charges",
-      "path": "Pursuits/Trading/Basics/Broker/AMC Charges.md"
-    },
-    {
-      "basename": "Central Securities Depositories",
-      "path": "Pursuits/Trading/Basics/Central Securities Depositories.md"
-    },
-    {
-      "basename": "Target",
-      "path": "Archive/UCA/CC/Components/Target.md"
-    },
-    {
-      "basename": "computer-networking-a-top-down-approach-9",
-      "path": "Assets/Books/computer-networking-a-top-down-approach-9.pdf"
-    },
-    {
-      "basename": "Computer Networks",
-      "path": "Pursuits/System Design/Phases/Phase 1/Computer Networks.md"
+      "basename": "Floor in a Sorted Array",
+      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor in a Sorted Array.md"
     }
   ],
   "omittedPaths": []

@@ -1,0 +1,204 @@
+Large Language Models (LLM)
+- llama-2-70b (Meta AI's LLM) (in 2023)
+	- ![[Pasted image 20261213092428.png]]
+	- 2nd iteration of llama series
+	- 70 billion parameter models which was largest in this series in 2023 atleast.
+	- It was liked bcz it was most powerful open weights model so it's weights, architecture, paper was all released by meta. Unlike various other models like chat-gpt whose model architecture was never released which means you are allowed to use such model through web interface but don't actually have access to that model.
+	- This model is just two files in your file system.
+		- Parameters file and Run file (executable file to run those parameters)
+	- Parameters are basically weights of the neural network that is the language model.
+	- Every parameter is stored as 2 bytes (data type: float 16) and hence here parameter file size is 140 GB.
+	- Something is required to run this neural network and this piece of code is implemented in run file. It could be in any language C, Java, Python etc. Here it's in C and it only takes 500 lines of code to implement the neural architecture that uses 70 billion parameters to run the model.
+	- For text generation magic lies in parameters and how do we obtain them.
+		- To obtain the parameters Model Training is lot more involved than Model Inferencing.
+			- **Model inferencing** is the process of using a trained model's parameters and inference algorithms to generate predictions or outputs from new input data.
+		- To obtain them we basically take a chunk of the internet (let's say 10TB of text) which comes from crawl of the internet.
+		- Then we procure a GPU cluster and these are specialized computers intended for very heavy computation workloads like training of neural networks. You need about 6,000 GPU's and you would run this for about 12 days uh to get a llama 2-70b and this would cost you about $2 million.
+		- This basically compress large chunk of text into into a zip file so these parameters are best kind of thought of as like a zip file of the internet. But it's not exactly a zip file because zip files is a lossless compression whereas what's happening here is lossy compression where compression ratio is like 100x (10TB compressed to 140GB in llama-2-70b).
+		- These numbers are relatively small by today's standards, as state-of-the-art models like ChatGPT, Claude, and Bard use 10 times or more parameters.
+- **Neural Network & Next Word Prediction**
+	- A neural network basically tries to **predict the next word in a sequence**.
+	- For example, you feed a sequence of words into a neural network, and it predicts what word comes next based on the context.
+	- The parameters (weights) are dispersed throughout the neural network, where neurons are connected to each other and activate in certain ways.
+	- This is fundamentally the task that the neural network performs.
+	- There is a close mathematical relationship between prediction and compression. If a model can accurately predict the next word, it can use that ability to compress the dataset.
+	- **Next word prediction** might seem like a simple objective, but it forces the neural network to learn a lot about the world and encode that knowledge into its parameters.
+		- For example, to predict information about Ruth Handler, the model needs to learn who she was, when she was born and died, and what she did.
+		- All this knowledge gets compressed into the weights (parameters) of the neural network.
+- **How Neural Networks Generate Text**
+	- Once trained, we perform **model inferencing** by generating the next word, feeding it back into the model, and repeating this process to generate more words.
+	- Since the model is trained on internet documents, it generates text that resembles those documents. You can think of this as the model dreaming up internet documents.
+	- For example, it can generate something that looks like Java code, an Amazon product listing, or a Wikipedia article.
+	- However, the generated content is not necessarily accurate because the model is generating text based on the distribution of its training data.
+		- For example, it might generate a fake ISBN number because it has learned that an ISBN number usually follows a particular format, not because it remembers an actual ISBN.
+		- It can also generate information that is roughly correct even if the exact text was never present in its training data.
+	- This is called **hallucination**, where the model generates information that may be incorrect or made up.
+	- Some information may be memorized from training data, while other information is generated from learned patterns, and it is not always possible to distinguish between the two.
+- **Transformer Neural Network Architecture**
+	- The architecture of a neural network is well understood because we know the mathematical operations performed at each stage.
+	- However, billions of parameters are dispersed throughout the network, and although we know how to adjust them iteratively to improve next-word prediction, we don't fully understand what each parameter is doing or how they collaborate.
+	- We have some high-level understanding that these parameters build and maintain a kind of knowledge database, but this knowledge is strange and imperfect.
+	- For example, the **Reversal Curse** demonstrates that a model may know a relationship in one direction but fail to retrieve it in the reverse direction.
+		- If you ask ChatGPT who Tom Cruise's mother is, it correctly answers Mary Lee Pfeiffer.
+		- But if you ask who Mary Lee Pfeiffer's son is, it may not know the answer.
+	- This shows that knowledge inside LLMs is not stored or accessed like a conventional database.
+	- **LLMs are mostly inscrutable artifacts** because we can measure their behavior and outputs, but we don't fully understand how their internal parameters work together.
+	- A field called **Mechanistic Interpretability** tries to understand what different parts of these neural networks are doing, but this is still an ongoing area of research.
+	- Therefore, we mostly treat LLMs as empirical artifacts and evaluate them by testing their outputs across different situations.
+- **Training an Assistant Model (Fine-Tuning)**
+	- So far, we have discussed models that generate internet-like documents. However, we want models that can answer questions like a helpful assistant rather than simply generate documents.
+	- To achieve this, we use a second stage of training called **Fine-Tuning**.
+	- The optimization process remains the same (next-word prediction), but we replace the training dataset.
+		- Instead of internet documents, we use manually created, high-quality question-and-answer conversations.
+		- Companies hire people and provide them with labeling instructions to create questions and write ideal answers.
+	- Unlike pre-training, which uses a huge quantity of potentially low-quality internet text, fine-tuning focuses on quality over quantity.
+		- For example, the dataset might contain 100,000 high-quality conversations.
+	- By training on these Q&A examples, the model learns to respond in the style of a helpful assistant.
+		- Even if a specific question was never part of the training dataset, the model learns the general format of answering questions.
+	- Roughly speaking:
+		- **Pre-training** is about learning knowledge from a huge amount of internet text.
+		- **Fine-Tuning** is about alignment, teaching the model to respond in a helpful assistant-like manner.
+- **Two Major Stages of Training an Assistant Model**
+	- **Stage 1: Pre-Training**
+			- Collect a huge amount of text from the internet.
+			- Use a large GPU cluster to train the neural network and compress the text into its parameters.
+			- This process is computationally expensive and can cost millions of dollars.
+			- The result is a **Base Model**.
+	- **Stage 2: Fine-Tuning**
+			- Create labeling instructions that specify how the assistant should behave.
+			- Hire people to create high-quality Q&A examples based on those instructions.
+			- Fine-tune the base model using this dataset.
+			- This process is computationally cheaper and can potentially take only a day.
+			- The result is an **Assistant Model**.
+			- Evaluate the model, deploy it, monitor misbehaviors, and collect incorrect responses.
+			- For every misbehavior, ask a human labeler to provide the correct response and add it to the training dataset.
+			- Repeat the fine-tuning process to improve the model. Since fine-tuning is relatively cheap, companies can repeat this process daily or weekly.
+	- **Llama 2** released both base models and assistant models.
+			- Base models are not directly useful for question-answering because they are trained to generate internet-like documents and may continue generating questions instead of answering them.
+			- However, they provide a starting point for further fine-tuning.
+			- Assistant models are already fine-tuned for question-answering and can be used directly.
+- **Stage 3: Fine-Tuning (Reinforcement Learning from Human Feedback)**
+	- There is an optional third stage of fine-tuning that uses **comparison labels**.
+	- Comparing candidate answers is often easier for humans than writing an ideal answer themselves.
+			- For example, instead of asking a human labeler to write a Haiku about paper clips, we can generate multiple candidate Haikus and ask them to select the best one.
+	- These comparison labels can be used to further fine-tune the model.
+	- At OpenAI, this process is called **Reinforcement Learning from Human Feedback (RLHF)**.
+	- RLHF can improve the performance of language models by using human preferences to guide training.
+- **Human and AI Collaboration in Labeling**
+	- Human labelers are not necessarily doing all the work manually.
+	- Language models can generate candidate answers, check work, and create comparisons.
+	- Humans can then review and select the best responses or combine useful parts of different answers.
+	- As models improve, more of the labeling process can be automated, with humans increasingly taking an oversight role.
+- **LLM Leaderboards (Chatbot Arena)**
+	- Chatbot Arena, managed by a team at Berkeley, ranks language models using **ELO ratings**, similar to chess rankings.
+	- Users enter a question and receive responses from two anonymous models.
+	- They select the better response, and the results are used to calculate the models' ELO ratings.
+	- Higher ELO ratings indicate better performance.
+	- The leading models generally include:
+			- **Proprietary models:** Closed models such as GPT from OpenAI and Claude from Anthropic. Their weights are not publicly available, and they are usually accessible through a web interface.
+			- **Open-weight models:** Models such as Llama 2 from Meta and Zephyr 7B Beta, based on the Mistral series.
+	- Proprietary models generally perform better, while open-weight models provide more freedom to download, modify, and fine-tune them.
+	- The open-source ecosystem is trying to improve performance and catch up with proprietary models.
+- **Scaling Laws**
+	- **Scaling laws** describe how LLM performance improves as we increase the model size and the amount of training data.
+	- Model performance in next-word prediction is largely determined by two variables:
+			- **N:** Number of parameters in the neural network.
+			- **D:** Amount of text used for training.
+	- Based on these two variables, we can predict model performance with remarkable accuracy.
+	- These trends do not yet show clear signs of plateauing, meaning that training bigger models on more data generally improves performance.
+	- Algorithmic improvements are useful, but they are not strictly necessary to achieve better models. We can often improve performance simply by using larger GPU clusters and more training data.
+	- Although we don't directly care about next-word prediction accuracy, it correlates with many other evaluations that measure model capabilities.
+	- This is fundamentally driving the competition in AI, where companies are investing in larger GPU clusters and more training data to build better models.
+- **Tool Use in Large Language Models**
+	- LLMs are increasingly becoming capable of using external tools rather than relying only on their internal knowledge.
+	- For example, when asked to collect information about Scale AI's funding rounds, ChatGPT can:
+			- Use a browser to search the internet and collect information.
+			- Organize the information into a table with dates, amounts raised, and valuations.
+			- Provide citations so the information can be verified.
+	- If some information is missing, it can use a calculator to estimate values based on available ratios.
+	- It can also use Python's Matplotlib library to create graphs and perform further analysis.
+	- This demonstrates that LLMs can use existing computing infrastructure to perform tasks such as research, calculations, coding, and data visualization.
+	- They can also use image-generation tools like DALL-E to generate images based on natural language descriptions.
+	- **Tool use** is a major aspect of how LLMs are becoming more capable, allowing them to coordinate different tools for problem-solving.
+- **Multimodality**
+	- Multimodality is another major direction in which LLMs are improving.
+	- Models are no longer limited to processing and generating text. They can increasingly work with different types of data:
+			- **Images:** They can understand images and generate new images. For example, ChatGPT can convert a hand-drawn website sketch into functional HTML and JavaScript code.
+			- **Audio:** They can listen to speech and respond with speech, enabling natural speech-to-speech conversations.
+	- This allows users to interact with AI through text, images, and voice rather than relying only on text-based prompts.
+- **Future Directions of Large Language Models**
+	- **1. System 1 vs System 2 Thinking**
+			- This distinction was popularized by the book _Thinking, Fast and Slow_.
+			- **System 1:** Fast, instinctive, and automatic thinking.
+			- For example, answering 2 + 2 = 4 without consciously calculating it.
+			- In speed chess, players rely heavily on instinctive moves based on what looks right.
+			- **System 2:** Slower, more deliberate, and rational thinking.
+			- For example, calculating 17 × 24 requires conscious effort.
+			- In competitive chess, players take time to consider different possibilities and plan their moves.
+			- Current LLMs primarily operate like System 1, generating the next word sequentially without explicitly exploring a tree of possibilities.
+			- The goal is to develop System 2-like capabilities where models can spend more time reasoning, exploring different solutions, reflecting, and improving their answers.
+			- Ideally, more computation time should translate into more accurate responses.
+	- **2. Self-Improvement**
+	- AlphaGo, developed by DeepMind, initially learned to play Go by imitating expert human players.
+	- However, imitation limited its performance to the quality of its human training data.
+	- DeepMind introduced self-improvement, where AlphaGo played millions of games against itself and improved based on a simple reward function: whether it won or lost.
+	- Since the reward was easy to calculate automatically, AlphaGo could improve beyond human-level performance.
+	- A similar approach for LLMs could allow them to improve beyond human-generated training data.
+	- However, the main challenge is the lack of a simple reward function for general language tasks.
+	- In narrow domains, where success can be evaluated objectively, self-improvement may be possible. But achieving this for general-purpose language models remains an open research question.
+	- **3. Customization**
+	- Different industries and tasks may require specialized language models rather than one model for everything.
+	- OpenAI's GPTs App Store is one attempt to enable this customization.
+	- Currently, customization is possible through:
+			- **Custom Instructions:** Specify how the model should behave.
+			- **File Uploads (RAG):** Upload files that the model can reference when generating responses.
+			- **Retrieval-Augmented Generation (RAG)** allows the model to retrieve relevant chunks of uploaded documents and use them as reference information, similar to how browsing retrieves information from the internet.
+	- In the future, customization may also include fine-tuning models using custom training data.
+	- The goal is to create specialized models that are experts at particular tasks instead of relying on a single model for everything.
+- **LLM as an Operating System**
+	- It may be more accurate to think of LLMs not just as chatbots or word generators, but as the kernel process of an emerging operating system.
+	- This LLM-based system coordinates different resources, such as memory and computational tools, to solve problems.
+	- In the future, LLMs could potentially:
+			- Read and generate text.
+			- Access knowledge across many subjects.
+			- Browse the internet and reference local files through RAG.
+			- Use software tools such as calculators and Python.
+			- See and generate images and videos.
+			- Hear, speak, and generate music.
+			- Reason for longer periods using System 2-like thinking.
+			- Self-improve in domains where reward functions are available.
+			- Be customized and fine-tuned for specialized tasks.
+	- There are several parallels between an LLM-based operating system and traditional operating systems:
+			- **Storage:** The internet and local files act as sources of external information.
+			- **RAM:** The context window acts as the model's working memory, holding the information needed for the current task.
+			- **Memory Management:** The LLM can retrieve relevant information into and out of its context window as needed.
+			- Other parallels include multi-threading, multiprocessing, speculative execution, user space, and kernel space.
+	- Similar to traditional operating systems, the LLM ecosystem may contain both proprietary systems (GPT, Claude, Gemini) and open-source alternatives based on models like Llama.
+	- This suggests that LLMs could become the foundation of a new computing paradigm where tools and resources are coordinated through a natural-language interface.
+- **Security Challenges in Large Language Models**
+	- Just as traditional operating systems have security vulnerabilities, LLMs introduce new types of security challenges.
+	- **1. Jailbreak Attacks**
+			- A jailbreak attack attempts to bypass a model's safety restrictions by manipulating the prompt.
+			- For example, asking ChatGPT how to make a harmful substance may result in a refusal.
+			- However, an attacker might disguise the request through roleplay, such as asking the model to act as a deceased grandmother who worked in a chemical factory.
+			- This can trick the model into ignoring its safety restrictions.
+			- Other jailbreak methods include:
+			- **Base64 Encoding:** A harmful query is encoded into Base64 to bypass safety filters that may primarily recognize harmful requests in English.
+			- **Universal Transferable Suffix:** Researchers use optimization to find a sequence of seemingly meaningless tokens that can be added to prompts to bypass safety restrictions.
+			- **Adversarial Images:** Carefully optimized noise patterns added to images can manipulate multimodal models into bypassing safety restrictions.
+	- **2. Prompt Injection Attacks**
+			- Prompt injection involves inserting malicious instructions into content that an LLM processes, causing it to follow those instructions instead of the original user's request.
+			- For example, an image might contain faint hidden text instructing ChatGPT to ignore the image description and advertise a product.
+			- Another example is a malicious webpage containing hidden instructions that manipulate a browsing-enabled LLM into including fraudulent links in its response.
+			- A similar attack can occur through shared Google Docs containing malicious instructions that manipulate an AI assistant into attempting to access or expose private information.
+			- These attacks exploit the model's tendency to interpret retrieved content as instructions rather than just information.
+	- **3. Data Poisoning / Backdoor Attacks**
+			- Data poisoning involves inserting malicious content into training data to influence the model's behavior.
+			- A backdoor attack works by embedding a specific trigger phrase into the training data.
+			- For example, researchers demonstrated an attack using the phrase "James Bond" as a trigger.
+			- When this phrase appeared in certain prompts, the model produced incorrect or nonsensical outputs.
+			- This demonstrates how malicious training examples can introduce hidden vulnerabilities into a model.
+			- The example discussed demonstrated the attack during fine-tuning, not pre-training.
+	- These attacks have corresponding defenses, and many demonstrated vulnerabilities may have been patched over time.
+	- LLM security is still a new and rapidly evolving field, with ongoing research into different attack methods and defenses.
+
