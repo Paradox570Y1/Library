@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pursuits/AI/Assets/Untitled 1.md",
+                "file": "Pursuits/AI/AI Engineering.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled 1"
+              "title": "AI Engineering"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -320,8 +321,10 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "a858884b1a667056",
+  "active": "40bec6880cdb652b",
   "lastOpenFiles": [
+    "Pursuits/AI/Assets/Untitled 1.md",
+    "Pursuits/WebD/HTML/absolute.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/LinkedList/Add Numbers.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/All divisors of number.md",
     "Archive/UCA/AOC/AOC 1.md",
@@ -346,8 +349,6 @@
     "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Merge two sorted arrays.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/LinkedList/Middle of LL.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/DP/N-Queens.md",
-    "Assets/Images/Nearest Smallest Element.md",
-    "Assets/Images/new db.md",
     "Assets/Images/Pasted image 20261213092428.png",
     "Pasted image 20261213092240.png",
     "Pasted image 20261213092308.png",
