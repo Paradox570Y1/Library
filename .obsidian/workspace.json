@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "754e77dca4cb7b87",
+        "id": "5ad7c50c74d7fe76",
         "type": "tabs",
         "children": [
           {
-            "id": "a858884b1a667056",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pursuits/WebD/HTML/absolute.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "absolute"
-            }
-          },
-          {
-            "id": "40bec6880cdb652b",
+            "id": "a4c9410b457a1f85",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "Pursuits/AI/AI Engineering.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "AI Engineering"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -90,6 +75,16 @@
               "state": {},
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "9e86b14ef28494e0",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent Files"
             }
           }
         ]
@@ -289,8 +284,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           }
         ]
@@ -302,11 +297,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-projects:Open projects": false,
-      "janitor:Janitor: scan vault": false,
-      "pdf-plus:PDF++: Toggle auto-copy": false,
-      "pdf-plus:PDF++: Toggle auto-focus": false,
-      "pdf-plus:PDF++: Toggle auto-paste": false,
       "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -317,12 +307,26 @@
       "media-extended:Open media": false,
       "obsidian-shellcommands:Shell commands: Custom variables": false,
       "obsidian-git:Open Git source control": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
       "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-projects:Open projects": false,
+      "janitor:Janitor: scan vault": false,
       "periodic-notes:Open today": false
     }
   },
-  "active": "40bec6880cdb652b",
+  "active": "a4c9410b457a1f85",
   "lastOpenFiles": [
+    "Assets/Blueprints/AI Engineering.excalidraw",
+    "Pursuits/AI/AI Engineering.md",
+    "Pursuits/AI/Assets/Large Language Models(A).md",
+    "Assets/Images/Pasted image 20261217013215.png",
+    "Pursuits/Linux Setup/Customize/Customisation.md",
+    "Pursuits/Linux Setup/Customize/Index.md",
+    "Pursuits/Linux Setup/Customize",
+    "Pursuits/Linux Setup",
+    "Untitled.md",
     "Pursuits/AI/Assets/Untitled 1.md",
     "Pursuits/WebD/HTML/absolute.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/LinkedList/Add Numbers.md",
@@ -343,12 +347,6 @@
     "Pursuits/DSA/Programming/Topics/Practical Learning/Strings/Implement Atoi.md",
     "Assets/Images/Important.md",
     "Pursuits/DSA/Programming/Topics/Practical Learning/Strings/Largest Odd Number in a String.md",
-    "Archive/Interns/JPMorgan.md",
-    "Pursuits/DSA/Programming/Topics/Java Fundamentals/Learnings.md",
-    "Assets/Images/Media Note - YouTube.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/Array Questions/Merge two sorted arrays.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/LinkedList/Middle of LL.md",
-    "Pursuits/DSA/Programming/Topics/Practical Learning/DP/N-Queens.md",
     "Assets/Images/Pasted image 20261213092428.png",
     "Pasted image 20261213092240.png",
     "Pasted image 20261213092308.png",
@@ -356,19 +354,15 @@
     "Pasted image 20261213092211.png",
     "Pasted image 20261213092152.png",
     "Pursuits/AI/Assets",
-    "Assets/Blueprints/AI Engineering.excalidraw",
     "Pursuits/AI",
     "Assets/Blueprints",
     "Pursuits/Automation Engine/About AI",
     "Pursuits/Automation Engine/Pre Discovery/Diagrams",
     "Assets/Prompts",
     "Pursuits/GoLang/Programming",
-    "Pursuits/GoLang",
-    "Pursuits/Trading/Basics/Broker",
     "Assets/Images/Pasted image 20260706234335.png",
     "Assets/Images/Pasted image 20260706234328.png",
     "Assets/Images/Pasted image 20260705123831.png",
-    "Substrate/Images/WhatsApp Image 2025-07-08 at 19.51.25_0fccf2b7.jpg",
     "Niche/Interesting Topics/Work.canvas"
   ]
 }

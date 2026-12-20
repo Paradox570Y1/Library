@@ -1,3 +1,3 @@
-- [Basics of AI](obsidian://open?vault=Lessons&file=Assets%2FBlueprints%2FAI%20Engineering.excalidraw)
+- [[AI Engineering.excalidraw|Basics]]
 - [[PLAN|Index]]
 	- [[Large Language Models(A)]]

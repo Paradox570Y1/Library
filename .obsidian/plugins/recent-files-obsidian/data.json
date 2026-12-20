@@ -5,6 +5,26 @@
       "path": "Pursuits/AI/AI Engineering.md"
     },
     {
+      "basename": "AI Engineering",
+      "path": "Assets/Blueprints/AI Engineering.excalidraw"
+    },
+    {
+      "basename": "Large Language Models(A)",
+      "path": "Pursuits/AI/Assets/Large Language Models(A).md"
+    },
+    {
+      "basename": "Pasted image 20261217013215",
+      "path": "Assets/Images/Pasted image 20261217013215.png"
+    },
+    {
+      "basename": "Customisation",
+      "path": "Pursuits/Linux Setup/Customize/Customisation.md"
+    },
+    {
+      "basename": "Index",
+      "path": "Pursuits/Linux Setup/Customize/Index.md"
+    },
+    {
       "basename": "absolute",
       "path": "Pursuits/WebD/HTML/absolute.md"
     },
@@ -121,16 +141,8 @@
       "path": "Assets/Images/Pasted image 20261213092428.png"
     },
     {
-      "basename": "Large Language Models(A)",
-      "path": "Pursuits/AI/Assets/Large Language Models(A).md"
-    },
-    {
       "basename": "PLAN",
       "path": "Pursuits/AI/Assets/PLAN.md"
-    },
-    {
-      "basename": "AI Engineering",
-      "path": "Assets/Blueprints/AI Engineering.excalidraw"
     },
     {
       "basename": "Working of AI",
@@ -187,14 +199,6 @@
     {
       "basename": "Search Insert Position",
       "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Search Insert Position.md"
-    },
-    {
-      "basename": "Ceil The Floor(unsorted array)",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Ceil The Floor(unsorted array).md"
-    },
-    {
-      "basename": "Floor in a Sorted Array",
-      "path": "Pursuits/DSA/Programming/Topics/Practical Learning/Binary Search/Floor in a Sorted Array.md"
     }
   ],
   "omittedPaths": []
